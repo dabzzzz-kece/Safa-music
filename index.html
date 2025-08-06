@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jasa Desain Logo Keren</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 40px 20px 80px;
+      overflow-x: hidden;
+      color: white;
+      background: radial-gradient(circle at center, #1e3c72, #2a5298);
+      position: relative;
+    }
+
+    /* Background bintang */
+    .stars {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0; left: 0;
+      overflow: hidden;
+      z-index: 0;
+    }
+    .star {
+      position: absolute;
+      width: 2px; height: 2px;
+      background: white;
+      animation: move 10s linear infinite;
+      opacity: 0.7;
+    }
+    @keyframes move {
+      from {transform: translateY(-10vh);}
+      to {transform: translateY(110vh);}
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      animation: fadeInDown 1s ease-in-out;
+      z-index: 1;
+      position: relative;
+    }
+    .typewriter {
+      display: inline-block;
+      overflow: hidden;
+      border-right: 3px solid white;
+      white-space: nowrap;
+      width: 0;
+      animation: typing 4s steps(40, end) forwards, blink 0.7s step-end infinite alternate;
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      z-index: 1;
+      position: relative;
+    }
+    @keyframes typing { from { width: 0; } to { width: 100%; } }
+    @keyframes blink { 50% { border-color: transparent; } }
+
+    .section {
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      text-align: left;
+      opacity: 0;
+      animation: fadeIn 2s ease-in-out forwards;
+      z-index: 1;
+      position: relative;
+    }
+    .section:nth-of-type(1) { animation-delay: 0.5s; }
+    .section:nth-of-type(2) { animation-delay: 1s; }
+
+    .section h3 {
+      margin-top: 0;
+      text-align: center;
+      color: #FFD700;
+    }
+    .section ul {
+      list-style: none;
+      padding: 0;
+    }
+    .section li {
+      margin: 10px 0;
+      font-size: 1rem;
+      transform: translateX(-30px);
+      opacity: 0;
+      animation: slideIn 0.5s forwards;
+      transition: 0.3s;
+    }
+    .section li:hover {
+      transform: scale(1.05);
+      color: #FFD700;
+    }
+    .section li:nth-child(1){animation-delay: 1.2s;}
+    .section li:nth-child(2){animation-delay: 1.4s;}
+    .section li:nth-child(3){animation-delay: 1.6s;}
+    .section li:nth-child(4){animation-delay: 1.8s;}
+    .section li:nth-child(5){animation-delay: 2s;}
+
+    /* Slider foto */
+    .slider {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      margin: 30px auto;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    .slider img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s;
+      border-radius: 20px;
+    }
+    .slider img.active {
+      opacity: 1;
+    }
+    .slider img:hover {
+      transform: scale(1.1);
+      transition: 0.3s;
+      box-shadow: 0 0 20px rgba(255,255,255,0.6);
+    }
+
+    /* Tombol melayang */
+    .floating-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      z-index: 999;
+    }
+    .float {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      font-size: 2rem;
+      text-decoration: none;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      animation: floatAnim 3s ease-in-out infinite, pulse 2s infinite;
+      transition: 0.3s;
+      background-size: 60% auto;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .float:hover {
+      transform: scale(1.2) rotate(10deg);
+      box-shadow: 0 0 25px rgba(255,255,255,0.6);
+    }
+    .float.wa {
+      background-color: #25D366;
+      background-image: url('https://cdn-icons-png.flaticon.com/512/733/733585.png');
+    }
+    .float.yt {
+      background-color: #FF0000;
+      background-image: url('https://cdn-icons-png.flaticon.com/512/1384/1384060.png');
+      background-size: 55% auto;
+    }
+    @keyframes floatAnim {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes pulse {
+      0% {box-shadow: 0 0 0 0 rgba(255,255,255,0.3);}
+      70% {box-shadow: 0 0 20px 20px rgba(255,255,255,0);}
+      100% {box-shadow: 0 0 0 0 rgba(255,255,255,0);}
+    }
+
+    /* Footer copyright */
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.7);
+      animation: fadeGlow 3s infinite alternate;
+    }
+    @keyframes fadeGlow {
+      0% { text-shadow: 0 0 5px rgba(255,255,255,0.3); }
+      100% { text-shadow: 0 0 15px rgba(255,255,255,0.7); }
+    }
+
+    @keyframes fadeInDown {
+      0% {opacity: 0; transform: translateY(-30px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes slideIn {
+      from {opacity: 0; transform: translateX(-30px);}
+      to {opacity: 1; transform: translateX(0);}
+    }
+  </style>
+</head>
+<body>
+  <!-- Background bintang -->
+  <div class="stars" id="stars"></div>
+
+  <h1>𝗔𝘀𝘀𝗮𝗹𝗮𝗺𝘂'𝗮𝗹𝗮𝗶𝗸𝘂𝗺! 🙏</h1>
+  <div class="typewriter">𝗢𝗿𝗱𝗲𝗿 𝗝𝗮𝘀𝗮 𝗟𝗼𝗴𝗼 𝗗𝗲𝘀𝗮𝗶𝗻 𝗞𝗲𝗿𝗲𝗻 𝗦𝗲𝗸𝗮𝗿𝗮𝗻𝗴‼️</div>
+
+  <div class="section">
+    <h3>🎨 𝗝𝗮𝘀𝗮 𝗞𝗮𝗺𝗶:</h3>
+    <ul>
+      <li>🏎️ 𝗟𝗼𝗴𝗼 𝗥𝗮𝗰𝗶𝗻𝗴</li>
+      <li>💪 𝗟𝗼𝗴𝗼 𝗧𝗲𝗮𝗺</li>
+      <li>🎨 𝗟𝗼𝗴𝗼 𝗙𝘂𝗹𝗹 𝗖𝘂𝘀𝘁𝗼𝗺</li>
+      <li>👕 𝗗𝗲𝘀𝗮𝗶𝗻 𝗞𝗮𝗼𝘀 𝗥𝗮𝗰𝗶𝗻𝗴</li>
+      <li>📣 𝗣𝗼𝘀𝘁𝗲𝗿 / 𝗧𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝗬𝗧</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>💎 𝗞𝗲𝘂𝗻𝘁𝘂𝗻𝗴𝗮𝗻 𝗢𝗿𝗱𝗲𝗿 𝗗𝗶 𝗦𝗶𝗻𝗶 💎</h3>
+    <ul>
+      <li>💸 𝗛𝗮𝗿𝗴𝗮 𝗧𝗲𝗿𝗷𝗮𝗻𝗴𝗸𝗮𝘂</li>
+      <li>😻 𝗙𝗿𝗲𝗲 𝗥𝗲𝘃𝗶𝘀𝗶 𝗦𝗲𝗽𝘂𝗮𝘀𝗻𝘆𝗮</li>
+      <li>⏱️ 𝗘𝘀𝘁𝗶𝗺𝗮𝘀𝗶 𝗣𝗲𝗻𝗴𝗲𝗿𝗷𝗮𝗮𝗻 3-4 𝗛𝗮𝗿𝗶</li>
+      <li>🎁 *Order 3 gratis 1 logo*</li>
+    </ul>
+  </div>
+
+  <!-- Slider foto otomatis -->
+  <div class="slider">
+    <img src="https://i.ibb.co/3mP3wC7/logo1.jpg" class="active" alt="Logo 1">
+    <img src="https://i.ibb.co/64DGLR8/logo2.jpg" alt="Logo 2">
+    <img src="https://i.ibb.co/HrsHkDy/logo3.jpg" alt="Logo 3">
+  </div>
+
+  <!-- Tombol melayang -->
+  <div class="floating-btn">
+    <a class="float wa" href="https://wa.me/6285194924273?text=MINN%20MAU%20ORDER%20LOGO%20DONGZZZ" target="_blank"></a>
+    <a class="float yt" href="https://www.youtube.com/@safaaudioofficial51?sub_confirmation=1" target="_blank"></a>
+  </div>
+
+  <footer>
+    © 2025 Safa Audio Official. All Rights Reserved.
+  </footer>
+
+  <script>
+    // Membuat bintang acak
+    const starContainer = document.getElementById('stars');
+    for (let i = 0; i < 80; i++) {
+      let star = document.createElement('div');
+      star.className = 'star';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDuration = (5 + Math.random() * 10) + 's';
+      starContainer.appendChild(star);
+    }
+
+    // Slider otomatis
+    const slides = document.querySelectorAll('.slider img');
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }, 3000);
+
+    // Auto kirim pesan WA
+    window.onload = function() {
+      setTimeout(() => {
+        if(confirm("Halo! Mau langsung order logo keren di WhatsApp?")) {
+          window.open("https://wa.me/6285194924273?text=MINN%20MAU%20ORDER%20LOGO%20DONGZZZ", "_blank");
+        }
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
